@@ -1,10 +1,16 @@
 # atlas-109-spectralharp
 
-Strum the frequency spectrum like a harp to conjure eerie harmonic/spectral textures
+**Struck bins** · Strum a hand-drawn bank of harmonics.
+
+![Atlas 109 Struck bins CLAP editor with Sweep, Inharmonic, Sustain and Pluck controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [ddf/SpectralHarp](https://github.com/ddf/SpectralHarp) (Zlib) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Strum the frequency spectrum like a harp to conjure eerie harmonic/spectral textures
 
 ## Download (Linux & macOS CLAP)
 
